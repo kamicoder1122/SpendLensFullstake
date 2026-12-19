@@ -1,0 +1,16 @@
+{
+  "name": "spendlens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpendLens - AI business finance for small businesses (Vercel + Postgres)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}
